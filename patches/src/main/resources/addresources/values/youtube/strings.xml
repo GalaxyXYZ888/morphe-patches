@@ -2322,6 +2322,10 @@ AVC (H.264)
     <string name="morphe_video_delay_button_overlay_title">Show Video delay button</string>
     <string name="morphe_video_delay_button_overlay_summary">Tap and hold to reset the delay to 0 ms</string>
 
+    <!-- video.framerate.disableVideoFrameRateMatchingPatch -->
+    <string name="morphe_disable_video_frame_rate_matching_title">Disable video frame rate matching</string>
+    <string name="morphe_disable_video_frame_rate_matching_summary">Prevents the video player from requesting a refresh rate that matches the video. Can fix the screen staying at a low refresh rate while watching videos on some devices</string>
+
     <!-- video.livestream.rememberLiveStreamPositionPatch -->
     <string name="morphe_remember_live_stream_position_title">Remember live stream playback position</string>
     <string name="morphe_remember_live_stream_position_summary">For ongoing live streams, remembers and resumes your playback position instead of seeking to the current live position</string>
