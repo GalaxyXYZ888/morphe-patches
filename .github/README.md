@@ -1,6 +1,6 @@
 # Custom patches for YouTube
 
-This is my fork of [Morphe Patches](https://github.com/MorpheApp/morphe-patches). I use it to share two YouTube patches of my own that you install alongside the official ones. They are unofficial, so please don't report problems with them to the Morphe team.
+This is my fork of [Morphe Patches](https://github.com/MorpheApp/morphe-patches). I use it to share two YouTube patches of my own that you install alongside the official ones. They are unofficial, so please report problems with them [here](https://github.com/GalaxyXYZ888/morphe-patches/issues/new?template=00_custom_patches.yml) and not to the Morphe team.
 
 | Patch | What it does |
 |---|---|

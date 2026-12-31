@@ -1,0 +1,37 @@
+name: Custom patches bug report
+description: Report a problem with Keyword filter rules or Disable video frame rate matching.
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is for the two custom patches in this fork. For anything else in Morphe, use the [official repository](https://github.com/MorpheApp/morphe-patches/issues).
+  - type: dropdown
+    id: patch
+    attributes:
+      label: Patch
+      options:
+        - Keyword filter rules
+        - Disable video frame rate matching
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Versions
+      value: |
+        Custom patch:
+        Official Morphe Patches:
+        YouTube:
+        Phone and Android version:
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happens?
+      description: |
+        If patching fails, paste the error.
+        For Keyword filter rules, include the rule and the exact title of a video that was hidden or shown by mistake.
+    validations:
+      required: true
